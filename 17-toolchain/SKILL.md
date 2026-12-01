@@ -1,10 +1,8 @@
 ---
 name: android-toolchain
 description: 中文触发：工具链、环境搭建、jadx、apktool、baksmali、Frida、objection、IDA、Ghidra、unidbg、Il2CppDumper、ruby、安装、版本、Windows 配置 ｜ Android 逆向工具链搭建与排错：必装清单、版本要求、安装命令、常见报错对照、Windows 特有问题（路径中文、编码、PowerShell 差异）。新机器第一件事。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [工具链, 环境搭建, jadx, apktool, baksmali, Frida, objection, IDA, Ghidra, unidbg, Il2CppDumper, 安装, 版本]
 ---

@@ -1,10 +1,8 @@
 ---
 name: android-gen2-dex-unpack
 description: 中文触发：二级跳转、容器解密、fdex 解析、sm4 密钥扫描、加密段还原、unidbg 重放 ｜ 二代抽取型壳的容器与解密专章：段结构解析、加密算法判定、密钥扫描、离线前缀生成、unidbg 重放 native 解密函数。是 android-dex-rebuild 的前置取证环节。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [容器解密, fdex, sm4密钥, 加密段, unidbg, 二代容器]
 ---

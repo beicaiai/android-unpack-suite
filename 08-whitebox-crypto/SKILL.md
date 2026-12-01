@@ -1,10 +1,8 @@
 ---
 name: whitebox-cryptanalysis
 description: 中文触发：白盒加密、白盒 AES、白盒 SM4、查找表提取、DCA、DFA、差分计算分析、差分故障分析、BGE 攻击、外部编码、密钥恢复 ｜ 白盒加密的完整分析与攻击章：白盒结构识别、表提取、DCA（差分计算分析）、DFA（差分故障分析）、BGE 代数攻击、外部编码处理、等价实现复刻。含可运行脚本。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: cryptanalysis
 triggers: [白盒, whitebox, DCA, DFA, BGE, 查找表, 密钥恢复]
 ---

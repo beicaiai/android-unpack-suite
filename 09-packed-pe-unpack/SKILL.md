@@ -1,10 +1,8 @@
 ---
 name: packed-pe-unpack
 description: 中文触发：UPX 脱壳、PE 加壳、壳检测、改造 UPX 头修复、高熵段、导入表极少、DIE、pefile ｜ PE/ELF 被 UPX 或改造头壳保护时的识别与脱壳：熵与导入表判据、标准 UPX 解包、被改 magic/节名的手工头修复、脱壳后校验。补充 Android 之外的通用加壳场景。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: reverse
 triggers: [UPX, PE加壳, 改头修复, OEP, IAT, DIE]
 ---

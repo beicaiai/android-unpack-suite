@@ -1,10 +1,8 @@
 ---
 name: android-apk-audit
 description: 中文触发：APK 安全审计、Manifest 审计、导出组件、Content Provider、备份提取、WebView 漏洞、深链、Drozer、MobSF、MASVS、硬编码密钥、SharedPreferences、本地存储 ｜ APK 安全审计全流程：Manifest 逐项审计、导出组件利用、本地数据提取、网络与存储审计、第三方库与硬编码密钥排查、MASVS 对照。用于 App 渗透与合规评估。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-security
 triggers: [APK审计, Manifest审计, 导出组件, ContentProvider, 备份提取, WebView漏洞, Drozer, MobSF, MASVS, 硬编码密钥, 本地存储]
 ---

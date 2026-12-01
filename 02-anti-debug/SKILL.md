@@ -1,10 +1,8 @@
 ---
 name: android-anti-debug
 description: 中文触发：反调试绕过、反 Hook、反模拟器、Frida 检测、ptrace、TracerPid、Root 检测、反调试矩阵 ｜ Android + 原生二进制反调试/反 Hook/反模拟器/反调试后的完整对抗：检测点枚举、跨平台检测矩阵、可运行绕过脚本、逐层验证方法。用于加固壳、so 保护、Frida 被检测、进程被杀的场合。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [反调试, 反Hook, 反模拟器, Frida检测, ptrace, TracerPid, Root检测]
 ---

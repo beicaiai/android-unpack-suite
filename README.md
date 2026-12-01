@@ -1,7 +1,17 @@
 # Android 逆向 / 加壳对抗总包
 
-> 20 个技能 + 19 个脚本 · 一套装到任意 Agent 都能用
-> 作者：**BeiCai** ｜ MIT License
+<p>
+  <img alt="skills" src="https://img.shields.io/badge/skills-20-blue">
+  <img alt="scripts" src="https://img.shields.io/badge/scripts-19-green">
+  <img alt="platforms" src="https://img.shields.io/badge/platforms-dsh%20%7C%20claude%20%7C%20codex%20%7C%20cursor%20%7C%20gemini-lightgrey">
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-orange">
+</p>
+
+一套装到任意 AI Agent 就能用的 **Android / 原生二进制逆向对抗** 技能包。
+
+不是教程，是给 Agent 执行时读的操作手册——每个技能都写成「判据 → 命令 → 完成标准」的可执行形态。
+
+作者 **BeiCai** ｜ MIT License
 
 一套面向 **Android / 原生二进制逆向对抗** 的工程化技能包。不是教程，是给 AI Agent 执行时读的操作手册——每个技能都写成「判据 → 命令 → 完成标准」的可执行形态。
 

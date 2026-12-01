@@ -1,10 +1,8 @@
 ---
 name: android-frida-tactics
 description: 中文触发：Frida 脚本、hook 模板、加密抓密钥、SSL pinning、抓包、OkHttp hook、SharedPreferences、SQLite、ClassLoader、脱壳 hook、Cipher、SecretKeySpec ｜ Frida 实战战术库：40+ 可直接改目标名使用脚本模板，覆盖通用 hook、加密/签名捕获、网络请求、绕过类、数据存储、脱壳、Native hook。是 02（反调试）与 03~05（脱壳）的执行层弹药库。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [Frida, hook模板, 抓密钥, SSL pinning, 抓包, OkHttp, SharedPreferences, SQLite, ClassLoader, Cipher, SecretKeySpec, frida-trace]
 ---

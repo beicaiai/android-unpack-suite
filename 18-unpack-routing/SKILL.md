@@ -1,10 +1,8 @@
 ---
 name: android-unpack-routing
 description: 中文触发：脱壳路线、选哪个工具、脱壳方案对照、一代二代三代四代怎么选、脱壳工具对比、frida-dexdump vs FART vs BlackDex vs Youpk、成功率、脱壳失败排查 ｜ 脱壳路线总决策表：按代际与壳家族选工具、各工具优劣对比、成功率与代价、脱壳失败的系统排查顺序。是 01 判定之后的执行总纲。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [脱壳路线, 选哪个工具, 脱壳方案对照, 脱壳工具对比, 脱壳失败, frida-dexdump, FART, BlackDex, Youpk]
 ---

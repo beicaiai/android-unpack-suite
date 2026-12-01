@@ -1,10 +1,8 @@
 ---
 name: android-shell-detect
 description: 中文触发：加壳识别、壳类型判定、加固厂商识别、第几代壳、fdex 容器、stub loader、360加固、腾讯乐固、爱加密、梆梆、百度、阿里、娜迦、T盾、网易易盾、顶象、通付盾、几维安全 ｜ 静态判定 Android APK 是否加壳、属于哪个厂商家族、属于第几代（一代整体加密 / 二代函数抽取 / 三代 VMP / 四代白盒），输出结构化报告与下一步脱壳路线。覆盖 16 家主流加固。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [加壳识别, 壳类型, 加固识别, 第几代壳, fdex, stub loader, 壳家族, 360加固, 乐固, 爱加密, 梆梆, 娜迦, 易盾, 顶象]
 ---

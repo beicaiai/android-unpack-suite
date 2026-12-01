@@ -1,10 +1,8 @@
 ---
 name: re-methodology
 description: 中文触发：逆向总纲、逆向四阶段、RE 方法论、工具选型、调用约定、代码模式识别 ｜ 逆向工程总纲：侦察 → 静态 → 动态 → 文档四阶段的通用方法论、工具链选型、脚本环境（IDAPython/Ghidra/r2pipe/pwntools/capstone/keystone/unicorn/angr/Triton）、调用约定速查、常见代码模式识别。作为本包所有章节的入口。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: reverse
 triggers: [逆向, re, 方法论, methodology, 逆向工程, 工具选型, 调用约定]
 ---

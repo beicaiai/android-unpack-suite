@@ -1,10 +1,8 @@
 ---
 name: android-dex-unpack
 description: 中文触发：一代壳脱壳、整体加密、内存 dump DEX、frida-dexdump、panda-dex-dumper、BlackDex、FART、脱壳机 ｜ 一代（整体 DEX 加密 / stub-loader）与通用 DEX 内存获取：内存扫描、ClassLoader 枚举、脱壳机选型、dump 结果核验。产出可反编译的 DEX 集合。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [脱壳, 内存dump, frida-dexdump, BlackDex, FART, 一代壳]
 ---

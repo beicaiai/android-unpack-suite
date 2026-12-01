@@ -1,10 +1,8 @@
 ---
 name: android-apk-structure
 description: 中文触发：APK 结构、DEX 格式、文件头、class_defs、method_ids、code_off、字符串池、smali 结构、arsc 资源、SO 节表、ELF 头、JNI 静态注册、动态注册、RegisterNatives ｜ Android 二进制结构详解：DEX 头与各表偏移、smali 语法要点、ARSC 资源格式、SO 的 ELF 结构与 JNI 注册机制。是 01/03/05/12 判读数据的地基。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [APK结构, DEX格式, 文件头, class_defs, code_off, smali, arsc, ELF头, JNI注册, RegisterNatives]
 ---

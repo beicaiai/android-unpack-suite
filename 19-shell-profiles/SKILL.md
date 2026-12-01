@@ -1,10 +1,8 @@
 ---
 name: android-shell-profiles
 description: 中文触发：壳档案、360加固细节、乐固、爱加密、梆梆、娜迦、易盾、顶象、各家特征、入口类、so 清单、已知弱点、绕法 ｜ 16 家主流加固的逐家档案：专属文件清单、stub 入口、代际分布、已知弱点与绕过思路、踩坑记录。按厂商查，不再靠通用表猜。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [壳档案, 360加固, 乐固, 爱加密, 梆梆, 娜迦, 易盾, 顶象, 通付盾, 几维, 入口类, 已知弱点]
 ---

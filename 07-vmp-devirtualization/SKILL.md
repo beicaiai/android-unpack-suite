@@ -1,10 +1,8 @@
 ---
 name: android-vmp-devirtualization
 description: 中文触发：VMP 还原、虚拟机保护、去虚拟化、opcode 表、字节码提取、Java2C、native 桥接、解释器定位、VMProtect ｜ Android so 层 VMP / Java2C 的判定与还原：证明内层字节码 VM 的四条数据流、解释器定位、opcode 与操作数语义恢复、字节码提取、独立模拟器、覆盖率与等价性证明。含 VMProtect 动态去虚拟化的思路。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [VMP, 去虚拟化, opcode表, 字节码, Java2C, 自定义VM, 迷宫题]
 ---

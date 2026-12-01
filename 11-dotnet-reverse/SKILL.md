@@ -1,10 +1,8 @@
 ---
 name: dotnet-reverse
 description: 中文触发：.NET 逆向、dnSpy、de4dot、ConfuserEx、SmartAssembly、Dotfuscator、IL 反编译、C# 反混淆、资源解密 ｜ .NET 程序逆向：识别 .NET 程序集、de4dot 按混淆器去混淆、dnSpy 反编译与调试、IL 层定位 ldstr 与资源解密、多文件程序集处理。补充 Android/PE 之外的托管代码场景。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: reverse
 triggers: [.NET, dnSpy, de4dot, ConfuserEx, IL, C#混淆]
 ---

@@ -1,10 +1,8 @@
 ---
 name: android-repack-sign
 description: 中文触发：重打包、签名、zipalign、apksigner、签名校验绕过、重新签名、安装失败、签名不一致 ｜ 改完 smali / dex 之后的重打包与签名全链路：zipalign 对齐、apksigner 签名、签名校验绕过、常见安装报错对照。含 16KB 页对齐等新要求。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [重打包, 签名, zipalign, apksigner, 签名校验绕过, 安装失败]
 ---

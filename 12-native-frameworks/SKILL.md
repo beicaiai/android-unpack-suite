@@ -1,10 +1,8 @@
 ---
 name: native-framework-reverse
 description: 中文触发：Flutter 逆向、React Native 逆向、Unity IL2CPP、Cocos、Hermes、libapp.so、Dart AOT、libil2cpp、global-metadata.dat、reFlutter ｜ 跨平台框架 App 的逆向专章：识别框架、各框架的产物结构与突破口、IL2CPP 符号还原、Hermes 字节码、Dart AOT 分析。这类 App 不走 Java 层，前面几章的 DEX 思路会失效。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [Flutter, React Native, Unity, IL2CPP, Hermes, Dart AOT, Cocos]
 ---

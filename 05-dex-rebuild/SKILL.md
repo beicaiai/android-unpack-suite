@@ -1,10 +1,8 @@
 ---
 name: android-dex-rebuild
 description: 中文触发：函数抽取壳、二代壳、fdex 容器、方法体回填、code_off 重建、dex 修复、smali 重打包 ｜ 二代抽取型壳的完整还原：容器 triage → native 解密重放 → 方法体映射重建 → 头修复 → 核心业务链验收。也用于一代 dump 后的 dex 修复与重打包。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [方法体重建, code_off, dex修复, 函数抽取壳, smali]
 ---

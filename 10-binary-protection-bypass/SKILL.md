@@ -1,10 +1,8 @@
 ---
 name: binary-protection-bypass
 description: 中文触发：保护机制绕过、ASLR、PIE、NX、DEP、Canary、RELRO、FORTIFY、CET、MTE、checksec、栈溢出利用 ｜ ELF/PE 二进制保护机制的识别与绕过矩阵：每种防护配「所需原语 + 绕过手段 + 成功率 + 组合效应」，含 FORTIFY 的 %n 绕过、CET 影子栈、ARM MTE。面向 CTF pwn 与真实漏洞验证。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: pwn
 triggers: [ASLR, PIE, NX, Canary, RELRO, FORTIFY, CET, MTE, 保护机制]
 ---

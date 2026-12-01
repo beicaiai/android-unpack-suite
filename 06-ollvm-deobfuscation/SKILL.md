@@ -1,10 +1,8 @@
 ---
 name: android-ollvm-deobfuscation
 description: 中文触发：OLLVM 反混淆、控制流平坦化、去平坦化、BCF、虚假控制流、指令替换、MBA、字符串加密、Hikari、Goron、Pluto、D-810、deflat ｜ so 层混淆还原的完整打法：分支判型（OLLVM/Hikari/Goron/Pluto/Arkari/movfuscator）→ 平坦化还原 → 虚假控制流与 MBA 化简 → 字符串解密 → 导入隐藏 → 反反汇编。产出可读伪代码。
-version: 1.2.0
 author: BeiCai
 license: MIT
-revision_date: 2026-11-12
 category: android-reverse
 triggers: [OLLVM, 反混淆, 控制流平坦化, BCF, MBA, Hikari, D-810]
 ---
